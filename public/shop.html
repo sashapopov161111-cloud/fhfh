@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10101b">
+  <title>AuthSpace — магазин</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/shop.css">
+</head>
+<body>
+<div id="shopView">
+    <header class="shop-bar">
+      <div class="brand"><div class="brand-mark">A</div><span>AUTH<span class="brand-accent">SPACE</span></span></div>
+      <nav class="shop-nav">
+        <button class="nav-btn active" id="navShop" type="button">Каталог</button>
+        <button class="nav-btn" id="navFavorites" type="button">Избранное <b id="favCount">0</b></button>
+        <button class="nav-btn" id="navOrders" type="button">Мои заказы</button>
+      </nav>
+      <div class="shop-search-wrap">
+        <input id="searchInput" class="shop-search" type="search" placeholder="Искать товары и категории..." aria-label="Поиск товаров">
+      </div>
+      <div class="shop-actions">
+        <span class="chip ghost user-chip" id="userEmailChip" title="Текущий аккаунт"></span>
+        <button class="chip" id="cartBtn" type="button">Корзина <b id="cartCount">0</b></button>
+        <button class="chip ghost" id="logoutButton" type="button">Выйти</button>
+      </div>
+    </header>
+
+    <main class="shop-main">
+      <section id="catalogView">
+        <div class="market-hero" id="marketHero">
+          <div class="hero-content">
+            <span class="hero-pill">МАРКЕТПЛЕЙС · ДОСТАВКА ЗА 1 ДЕНЬ</span>
+            <h2>Скидки до 20% и рассрочка 0% на всё для рабочего места</h2>
+            <p>Выбирайте товары, добавляйте в избранное и получайте заказы в пункте выдачи или курьером до двери.</p>
+            <div class="hero-actions">
+              <button class="chip accent" id="heroDealsBtn" type="button">Смотреть хиты и скидки</button>
+              <button class="chip" id="heroAllBtn" type="button">Весь каталог</button>
+            </div>
+          </div>
+          <div class="hero-perks">
+            <div class="perk"><span>⚡</span><b>Быстрая доставка</b><small>От 1 дня по городу</small></div>
+            <div class="perk"><span>💳</span><b>Рассрочка 0-0-12</b><small>Удобно по месяцам</small></div>
+            <div class="perk"><span>🛡️</span><b>Гарантия 1 год</b><small>Возврат без проблем</small></div>
+          </div>
+        </div>
+
+        <div class="shop-head">
+          <h1>Всё для рабочего места</h1>
+          <div class="shop-controls">
+            <div class="filters" id="filters"></div>
+            <select id="sortSelect" class="sort-select" aria-label="Сортировка товаров">
+              <option value="default">По умолчанию</option>
+              <option value="price-asc">Сначала дешевле</option>
+              <option value="price-desc">Сначала дороже</option>
+              <option value="rating">По рейтингу</option>
+            </select>
+          </div>
+        </div>
+        <div class="grid" id="grid"></div>
+      </section>
+      <section id="favoritesView" hidden>
+        <div class="shop-head"><h1>Избранные товары</h1></div>
+        <div class="grid" id="favoritesGrid"></div>
+      </section>
+      <section id="ordersView" hidden>
+        <div class="shop-head"><h1>Мои заказы</h1></div>
+        <div id="ordersList"></div>
+      </section>
+    </main>
+
+    <aside class="drawer" id="drawer" aria-label="Корзина" hidden>
+      <div class="drawer-head"><h2>Корзина</h2><button class="chip ghost" id="closeCart" type="button">Закрыть</button></div>
+      <div class="drawer-body">
+        <div id="cartItems" class="cart-items"></div>
+        <form id="checkoutForm" class="checkout-form">
+          <h3>Данные для доставки</h3>
+          <label for="deliveryType">Способ получения</label>
+          <select id="deliveryType" name="deliveryType" class="delivery-select">
+            <option value="courier">Курьером до двери</option>
+            <option value="pickup">Пункт выдачи (ПВЗ)</option>
+          </select>
+
+          <label for="paymentMethod">Способ оплаты</label>
+          <select id="paymentMethod" name="paymentMethod" class="delivery-select">
+            <option value="cash">Наличными при получении</option>
+            <option value="card_on_delivery">Картой при получении</option>
+            <option value="card_online">Картой онлайн</option>
+          </select>
+
+          <label for="customerName">Ваше имя</label>
+          <input id="customerName" name="name" type="text" placeholder="Например: Алина" required minlength="2" maxlength="80" autocomplete="name">
+
+          <label for="customerPhone">Номер телефона</label>
+          <input id="customerPhone" name="phone" type="tel" placeholder="+7 999 123-45-67" required minlength="5" maxlength="30" autocomplete="tel">
+
+          <label for="customerAddress">Адрес (где вы находитесь)</label>
+          <input id="customerAddress" name="address" type="text" placeholder="Город, улица, дом, квартира" required minlength="5" maxlength="250" autocomplete="street-address">
+
+          <label for="customerComment">Комментарий (необязательно)</label>
+          <input id="customerComment" name="comment" type="text" placeholder="Подъезд, ориентир или время доставки" maxlength="300">
+
+          <div class="drawer-foot">
+            <div class="total-row"><span>Итого</span><b id="cartTotal">0 $</b></div>
+            <button class="primary-button" id="checkoutBtn" type="submit"><span>Оформить заказ</span></button>
+          </div>
+        </form>
+      </div>
+    </aside>
+    <div class="modal-backdrop" id="productModal" hidden>
+      <div class="product-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <button class="modal-close" id="closeProductModal" type="button" aria-label="Закрыть">✕</button>
+        <div class="modal-pic" id="modalPic"></div>
+        <div class="modal-info">
+          <div class="modal-top-tags" id="modalTags"></div>
+          <h2 id="modalTitle"></h2>
+          <div class="product-rating" id="modalRating"></div>
+          <p class="modal-desc" id="modalDesc"></p>
+          <div class="modal-delivery" id="modalDelivery"></div>
+          <div class="modal-price-box" id="modalPriceBox"></div>
+          <div class="modal-actions">
+            <button class="chip" id="modalFavBtn" type="button">♡ В избранное</button>
+            <button class="primary-button modal-add-btn" id="modalAddBtn" type="button"><span>Добавить в корзину</span></button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scrim" id="scrim" hidden></div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </div>
+    <script src="/shop.js"></script>
+</body>
+</html>

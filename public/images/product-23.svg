@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="65%"><stop offset="0%" stop-color="#2c244d"/><stop offset="100%" stop-color="#141322"/></radialGradient>
+  </defs>
+  <rect width="600" height="420" fill="url(#bg)"/>
+  <ellipse cx="300" cy="322" rx="185" ry="22" fill="#090910" opacity="0.75"/>
+  <!-- Cables passing through -->
+  <path d="M180 120 V290 M260 110 V295 M340 110 V295 M420 120 V290" stroke="#7c829e" stroke-width="10" stroke-linecap="round"/>
+  <path d="M260 110 V295" stroke="#a78bfa" stroke-width="4" stroke-linecap="round"/>
+  <path d="M340 110 V295" stroke="#7ee0b0" stroke-width="4" stroke-linecap="round"/>
+  <!-- Organizer block -->
+  <rect x="135" y="180" width="330" height="72" rx="20" fill="#262838" stroke="#8b5cf6" stroke-width="2.5"/>
+  <circle cx="180" cy="216" r="14" fill="#141520" stroke="#a78bfa" stroke-width="2"/>
+  <circle cx="260" cy="216" r="14" fill="#141520" stroke="#a78bfa" stroke-width="2"/>
+  <circle cx="340" cy="216" r="14" fill="#141520" stroke="#a78bfa" stroke-width="2"/>
+  <circle cx="420" cy="216" r="14" fill="#141520" stroke="#a78bfa" stroke-width="2"/>
+</svg>

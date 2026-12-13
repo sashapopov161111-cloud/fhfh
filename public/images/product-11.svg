@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#2c244d"/>
+      <stop offset="100%" stop-color="#141322"/>
+    </radialGradient>
+    <linearGradient id="mat" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#26283a"/>
+      <stop offset="100%" stop-color="#13141f"/>
+    </linearGradient>
+    <linearGradient id="stitch" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a78bfa"/>
+      <stop offset="50%" stop-color="#6d4bd2"/>
+      <stop offset="100%" stop-color="#60a5fa"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="420" fill="url(#bg)"/>
+  <ellipse cx="300" cy="300" rx="220" ry="30" fill="#090910" opacity="0.7"/>
+  <!-- Perspective XXL desk mat -->
+  <polygon points="105,155 495,155 545,285 55,285" fill="url(#mat)" stroke="url(#stitch)" stroke-width="4" stroke-linejoin="round"/>
+  <polygon points="116,164 484,164 528,275 72,275" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1.5" stroke-dasharray="8 6"/>
+  <!-- Subtle geometric pattern on mat -->
+  <path d="M160 225 L260 185 L340 245 L440 195" fill="none" stroke="#8b5cf6" stroke-width="2.5" stroke-opacity="0.35"/>
+  <circle cx="430" cy="240" r="18" fill="none" stroke="#a78bfa" stroke-opacity="0.3" stroke-width="2"/>
+</svg>

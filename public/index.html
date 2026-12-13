@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10101b">
+  <title>AuthSpace — вход и регистрация</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="page-shell">
+    <section class="auth-card" aria-label="Авторизация">
+      <div class="brand">
+        <div class="brand-mark">A</div>
+        <span>AUTH<span class="brand-accent">SPACE</span></span>
+      </div>
+
+      <section id="authView">
+        <div class="eyebrow">ВАШЕ ПРОСТРАНСТВО</div>
+        <h1 id="formTitle">С возвращением</h1>
+        <p class="subtitle" id="formSubtitle">Войдите, чтобы продолжить работу.</p>
+
+        <div class="tabs" role="tablist" aria-label="Выбор действия">
+          <button class="tab active" id="loginTab" type="button">Вход</button>
+          <button class="tab" id="registerTab" type="button">Регистрация</button>
+        </div>
+
+        <form id="authForm">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="name@example.com" autocomplete="email" required maxlength="254">
+
+          <label for="password">Пароль</label>
+          <div class="password-wrap">
+            <input id="password" name="password" type="password" placeholder="Минимум 8 символов" autocomplete="current-password" required minlength="8" maxlength="72">
+            <button class="show-password" id="togglePassword" type="button" aria-label="Показать пароль">Показать</button>
+          </div>
+
+          <button class="primary-button" id="submitButton" type="submit">
+            <span id="submitText">Войти</span>
+            <span aria-hidden="true">→</span>
+          </button>
+        </form>
+
+        <div id="message" class="message" role="status" aria-live="polite"></div>
+        <p class="footnote">Учебный проект на Node.js и Express</p>
+      </section>
+    </section>
+
+    <p class="bottom-note">Просто. Надёжно. В одном месте. · <a href="/admin.html" style="color:var(--purple-light);text-decoration:none">Панель администратора</a></p>
+  </main>
+  <script src="/app.js?v=2"></script>
+</body>
+</html>

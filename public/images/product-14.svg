@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="65%"><stop offset="0%" stop-color="#2c244d"/><stop offset="100%" stop-color="#141322"/></radialGradient>
+    <linearGradient id="box" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#35384a"/><stop offset="100%" stop-color="#181924"/></linearGradient>
+  </defs>
+  <rect width="600" height="420" fill="url(#bg)"/>
+  <ellipse cx="300" cy="332" rx="185" ry="22" fill="#090910" opacity="0.75"/>
+  <!-- 4 Antennas -->
+  <rect x="165" y="100" width="16" height="150" rx="8" fill="#2f3242" stroke="#686d87" stroke-width="1.5" transform="rotate(-10 173 250)"/>
+  <rect x="242" y="88" width="16" height="162" rx="8" fill="#2f3242" stroke="#686d87" stroke-width="1.5" transform="rotate(-3 250 250)"/>
+  <rect x="342" y="88" width="16" height="162" rx="8" fill="#2f3242" stroke="#686d87" stroke-width="1.5" transform="rotate(3 350 250)"/>
+  <rect x="419" y="100" width="16" height="150" rx="8" fill="#2f3242" stroke="#686d87" stroke-width="1.5" transform="rotate(10 427 250)"/>
+  <!-- Body -->
+  <polygon points="140,252 460,252 485,310 115,310" fill="url(#box)" stroke="#8b5cf6" stroke-width="2"/>
+  <rect x="155" y="280" width="290" height="8" rx="4" fill="#10111a"/>
+  <circle cx="250" cy="284" r="4" fill="#7ee0b0"/>
+  <circle cx="275" cy="284" r="4" fill="#9b78ff"/>
+  <circle cx="300" cy="284" r="4" fill="#9b78ff"/>
+  <circle cx="325" cy="284" r="4" fill="#60a5fa"/>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="65%"><stop offset="0%" stop-color="#2c244d"/><stop offset="100%" stop-color="#141322"/></radialGradient>
+  </defs>
+  <rect width="600" height="420" fill="url(#bg)"/>
+  <ellipse cx="300" cy="356" rx="95" ry="16" fill="#090910" opacity="0.75"/>
+  <!-- Strap -->
+  <rect x="256" y="64" width="88" height="288" rx="22" fill="#232534" stroke="#4c4f66" stroke-width="2"/>
+  <!-- Watch case -->
+  <rect x="224" y="128" width="152" height="164" rx="34" fill="#35394c" stroke="#9b78ff" stroke-width="3"/>
+  <rect x="236" y="140" width="128" height="140" rx="24" fill="#0e0f17"/>
+  <!-- Watch face -->
+  <circle cx="300" cy="210" r="46" fill="none" stroke="#8b5cf6" stroke-width="6" stroke-dasharray="220 60" stroke-linecap="round"/>
+  <circle cx="300" cy="210" r="34" fill="none" stroke="#7ee0b0" stroke-width="4" stroke-dasharray="140 80" stroke-linecap="round"/>
+  <line x1="300" y1="210" x2="300" y2="184" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="300" y1="210" x2="322" y2="220" stroke="#a78bfa" stroke-width="3" stroke-linecap="round"/>
+  <rect x="376" y="182" width="10" height="28" rx="4" fill="#7c829e"/>
+</svg>

@@ -1,0 +1,7 @@
+node_modules
+.env*
+atlas-credentials.env
+data
+authspace (3).zip
+.git
+.vercel

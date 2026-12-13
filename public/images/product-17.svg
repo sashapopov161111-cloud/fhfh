@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="65%"><stop offset="0%" stop-color="#2c244d"/><stop offset="100%" stop-color="#141322"/></radialGradient>
+  </defs>
+  <rect width="600" height="420" fill="url(#bg)"/>
+  <ellipse cx="300" cy="328" rx="170" ry="22" fill="#090910" opacity="0.75"/>
+  <!-- Base pad -->
+  <rect x="145" y="275" width="310" height="34" rx="17" fill="#242636" stroke="#6e7390" stroke-width="2"/>
+  <!-- Phone stand -->
+  <rect x="180" y="108" width="112" height="176" rx="18" fill="#171824" stroke="#9b78ff" stroke-width="2.5"/>
+  <circle cx="236" cy="196" r="34" fill="none" stroke="#a78bfa" stroke-width="4" stroke-dasharray="10 6"/>
+  <path d="M240 176 L226 198 H238 L232 216 L248 194 H236 Z" fill="#a78bfa"/>
+  <!-- Watch puck -->
+  <path d="M315 275 L340 165 H415" fill="none" stroke="#45495e" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="408" cy="165" r="34" fill="#1b1d2b" stroke="#7ee0b0" stroke-width="2.5"/>
+  <!-- Earbuds pad -->
+  <rect x="330" y="236" width="84" height="40" rx="14" fill="#2e3144" stroke="#8b5cf6" stroke-width="1.5"/>
+</svg>

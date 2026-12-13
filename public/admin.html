@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10101b">
+  <title>AuthSpace Admin — заявки клиентов</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/shop.css">
+  <link rel="stylesheet" href="/admin.css">
+</head>
+<body>
+  <main id="adminAuthView" class="page-shell">
+    <section class="auth-card" aria-label="Вход администратора">
+      <div class="brand">
+        <div class="brand-mark">A</div>
+        <span>AUTH<span class="brand-accent">SPACE</span></span>
+        <span class="admin-pill">ADMIN</span>
+      </div>
+
+      <div class="eyebrow">ПАНЕЛЬ АДМИНИСТРАТОРА</div>
+      <h1>Вход в админку</h1>
+      <p class="subtitle">Войдите, чтобы просматривать и обрабатывать заявки покупателей.</p>
+
+      <form id="adminLoginForm" class="admin-login-form">
+        <label for="adminUsername">Логин</label>
+        <input id="adminUsername" name="username" type="text" placeholder="admin" autocomplete="username" required maxlength="64">
+
+        <label for="adminPassword">Пароль</label>
+        <div class="password-wrap">
+          <input id="adminPassword" name="password" type="password" placeholder="••••••••" autocomplete="current-password" required maxlength="128">
+          <button class="show-password" id="toggleAdminPassword" type="button" aria-label="Показать пароль">Показать</button>
+        </div>
+
+        <button class="primary-button" id="adminSubmitBtn" type="submit">
+          <span id="adminSubmitText">Войти в панель</span>
+          <span aria-hidden="true">→</span>
+        </button>
+      </form>
+
+      <div id="adminMessage" class="message" role="status" aria-live="polite"></div>
+      <p class="footnote"><a href="/" class="admin-back-link">← Вернуться на сайт магазина</a></p>
+    </section>
+  </main>
+
+  <div id="adminDashboardView" hidden>
+    <header class="shop-bar">
+      <div class="brand">
+        <div class="brand-mark">A</div>
+        <span>AUTH<span class="brand-accent">SPACE</span></span>
+        <span class="admin-pill">ADMIN</span>
+      </div>
+      <div class="admin-live" id="liveIndicator" title="Автоматическая проверка новых заявок каждые 10 секунд">
+        <span class="live-dot"></span>
+        <span>Автообновление</span>
+      </div>
+      <div class="shop-actions">
+        <button class="chip" id="refreshOrdersBtn" type="button">Обновить</button>
+        <a class="chip ghost admin-link-chip" href="/">На сайт</a>
+        <button class="chip ghost" id="adminLogoutBtn" type="button">Выйти</button>
+      </div>
+    </header>
+
+    <main class="shop-main">
+      <section class="stats-grid" id="statsGrid" aria-label="Сводка по заявкам">
+        <div class="stat-card"><span>Всего заявок</span><b id="statTotal">0</b></div>
+        <div class="stat-card accent-card"><span>Новые</span><b id="statNew">0</b></div>
+        <div class="stat-card"><span>В работе / доставке</span><b id="statActive">0</b></div>
+        <div class="stat-card"><span>Выручка</span><b id="statRevenue">0 $</b></div>
+      </section>
+
+      <div class="admin-toolbar">
+        <div class="filters" id="statusFilters" role="tablist" aria-label="Фильтр заявок"></div>
+        <input id="searchInput" class="admin-search" type="search" placeholder="Поиск по имени, телефону, адресу или № заявки...">
+      </div>
+
+      <div id="adminOrdersList"></div>
+    </main>
+  </div>
+
+  <div class="toast" id="adminToast" role="status" aria-live="polite"></div>
+  <script src="/admin.js"></script>
+</body>
+</html>

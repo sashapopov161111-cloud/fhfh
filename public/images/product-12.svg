@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#2c244d"/>
+      <stop offset="100%" stop-color="#141322"/>
+    </radialGradient>
+    <linearGradient id="capsule" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4e5266"/>
+      <stop offset="100%" stop-color="#242634"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="420" fill="url(#bg)"/>
+  <ellipse cx="300" cy="348" rx="105" ry="18" fill="#090910" opacity="0.75"/>
+  <!-- Tripod legs -->
+  <path d="M300 265 L235 340 M300 265 L365 340 M300 265 L300 348" stroke="#4f5368" stroke-width="9" stroke-linecap="round"/>
+  <!-- Yoke mount -->
+  <path d="M236 165 L236 220 C236 252, 364 252, 364 220 L364 165" fill="none" stroke="#666b85" stroke-width="10" stroke-linecap="round"/>
+  <!-- Mic body -->
+  <rect x="260" y="92" width="80" height="140" rx="40" fill="url(#capsule)" stroke="#7c829e" stroke-width="2"/>
+  <!-- Mesh grille -->
+  <rect x="264" y="96" width="72" height="72" rx="36" fill="#181924"/>
+  <path d="M272 120 H328 M268 134 H332 M272 148 H328" stroke="#5b6078" stroke-width="3"/>
+  <!-- Purple glow ring & mute button -->
+  <rect x="260" y="166" width="80" height="6" fill="#9b78ff"/>
+  <circle cx="300" cy="198" r="10" fill="#141520" stroke="#a78bfa" stroke-width="2"/>
+  <circle cx="300" cy="198" r="4" fill="#7ee0b0"/>
+</svg>

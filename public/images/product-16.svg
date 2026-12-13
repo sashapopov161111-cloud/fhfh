@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="65%"><stop offset="0%" stop-color="#2c244d"/><stop offset="100%" stop-color="#141322"/></radialGradient>
+    <linearGradient id="chair" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#35364a"/><stop offset="100%" stop-color="#181924"/></linearGradient>
+  </defs>
+  <rect width="600" height="420" fill="url(#bg)"/>
+  <ellipse cx="300" cy="368" rx="130" ry="18" fill="#090910" opacity="0.75"/>
+  <!-- Base & wheels -->
+  <path d="M300 296 V345 M300 345 L210 364 M300 345 L390 364 M300 345 L255 370 M300 345 L345 370" stroke="#53576e" stroke-width="9" stroke-linecap="round"/>
+  <!-- Backrest -->
+  <path d="M245 72 C245 55, 355 55, 355 72 L375 235 L225 235 Z" fill="url(#chair)" stroke="#8b5cf6" stroke-width="2.5"/>
+  <path d="M262 82 L248 225 M338 82 L352 225" stroke="#a78bfa" stroke-width="4" stroke-opacity="0.6" stroke-linecap="round"/>
+  <rect x="268" y="88" width="64" height="28" rx="12" fill="#232534" stroke="#a78bfa" stroke-width="1.5"/>
+  <!-- Seat & armrests -->
+  <rect x="212" y="242" width="176" height="42" rx="16" fill="#242636" stroke="#7c829e" stroke-width="2"/>
+  <path d="M192 200 H220 V265" fill="none" stroke="#555970" stroke-width="12" stroke-linecap="round"/>
+  <path d="M408 200 H380 V265" fill="none" stroke="#555970" stroke-width="12" stroke-linecap="round"/>
+</svg>
